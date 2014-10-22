@@ -1,6 +1,6 @@
 # Default
-This ruleset allows absolutely necessary requests going under the hood, Policeman won't dosable it.
-It also contains some compatibility fixes, this will probably be put into a separate ruleset soon.
+This ruleset allows absolutely necessary requests going under the hood, Policeman won't disable it.
+It also contains some compatibility fixes, that will probably be put into a separate ruleset soon.
 
 # Persistent rules added by UI
 This ruleset holds rules you can add via popup or [preferences page](chrome://policeman/content/preferences.xul#user-rulesets).
