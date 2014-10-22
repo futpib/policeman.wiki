@@ -24,4 +24,10 @@ All of the following are allowed by this ruleset:
 + from `x.y.z` to `a.y.z`
 + from `x.y.z` to `b.a.y.z` and so on
 
+# Reject any
+Rejects anything at all. Set this as your last ruleset, and policeman behaves like a white-list (default).
 
+# Allow any
+Allows anything at all. Set this as your last ruleset, and policeman behaves like a black-list.
+
+"Reject any" and "Allow any" are special in a sence that one of them has to be enabled and has to be the last one.
