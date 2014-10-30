@@ -9,7 +9,7 @@ Cascading Style Sheets
 ### Scripts
 JavaScript files
 ### Objects
-Objects handled by plug-ins (flash, java, etc.). Subobject (requests from objects)
+Objects handled by plug-ins (flash, java, etc.). Requests _from_ objects for anything also fall into this category.
 ### Frames
 Usually, HTML Frames (frame, iframe), any kind of subdocument generally.
 ### XHRs
