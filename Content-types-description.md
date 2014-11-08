@@ -1,10 +1,11 @@
 ### Anything
 Matches any request
 ### Images
+Pictures and Graphics 
 ### Media
-Audios and Videos
+Audio and Videos
 ### Styles
-Cascading Style Sheets
+Cascading Style Sheets (CSS)
 ### Fonts
 ### Scripts
 JavaScript files
@@ -15,7 +16,7 @@ Usually, HTML Frames (frame, iframe), any kind of subdocument generally.
 ### XHRs
 XMLHttpRequest. Briefly, this is a mechanism JS scripts use to make requests.
 ### WebSockets
-This is also used by JS to communicate with server, unlike XHR, WebSockets are not one-time requests for something, but a persistent connection with server (usually).
+This is also used by JS to communicate with a server, unlike XHR, WebSockets are not one-time requests for something, but a persistent connection with a server (usually).
 ### DTDs
 Requests for document type definitions.
 ### Pings
