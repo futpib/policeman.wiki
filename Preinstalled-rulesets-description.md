@@ -6,7 +6,7 @@ It also contains some compatibility fixes, that may be put into a separate rules
 This ruleset holds rules you can add via popup or [preferences page](chrome://policeman/content/preferences.xul#user-rulesets).
 
 # Temporary rules added by UI
-This is like a previous one, but rules you add here are removed on Firefox restart.
+This is like a previous one, but rules you add here are removed on Firefox restart. "Suspend on this tab" also belongs here, unlike it's global counterpart (namely "Suspend operation") which is more like an off switch (it really applies earlier than any ruleset).
 
 # Same site
 Allows requests to domain same as the origin domain and to it's subdomains.
