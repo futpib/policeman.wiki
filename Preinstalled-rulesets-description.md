@@ -1,6 +1,11 @@
 # Default
 This ruleset allows absolutely necessary requests going under the hood, Policeman won't disable it.
-It also contains some compatibility fixes, that may be put into a separate ruleset some day.
+
+# Compatibility and workarounds
+Contains some compatibility fixes. Disabling it may break other add-ons and some web-sites.
+
+# Allow from file to file or web
+Allows requests from local files (file://... urls) to other local files and to any web destinations. If you disable it, saved web pages may not work properly.
 
 # Persistent rules added by UI
 This ruleset holds rules you can add via popup or [preferences page](chrome://policeman/content/preferences.xul#user-rulesets).
