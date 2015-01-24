@@ -31,7 +31,7 @@ All of the following are allowed by this ruleset:
 
 # Same base domain (≥ 0.19)
 Allows requests to same base domain and to it's subdomains.
-Almost the same as above but all the `co.uk` domains are handled properly.
+Almost the same as above but all the `co.uk`-like domains are handled properly.
 
 # Reject any
 Rejects anything at all. Set this as your last ruleset, and policeman behaves like a whitelist (default).
