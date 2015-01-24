@@ -21,7 +21,7 @@ All of the following are allowed by this ruleset:
 + from `www.y.z` to `y.z`
 + from `www.y.z` to `x.y.z` and so on
 
-# Same second-level domain (< 0.19)
+# Same second-level domain (Policeman < 0.19)
 Allows requests to same second-level domain as the origin domain and to it's subdomains.
 All of the following are allowed by this ruleset:
 + from `y.z` to `a.y.z`
@@ -29,7 +29,7 @@ All of the following are allowed by this ruleset:
 + from `x.y.z` to `a.y.z`
 + from `x.y.z` to `b.a.y.z` and so on
 
-# Same base domain (≥ 0.19)
+# Same base domain (Policeman ≥ 0.19)
 Allows requests to same base domain and to it's subdomains.
 Almost the same as above but all the `co.uk`-like domains are handled properly.
 
