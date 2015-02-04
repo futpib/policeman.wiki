@@ -2,7 +2,7 @@
 1. Download and extract latest [zipped Policeman sources](https://github.com/futpib/policeman/archive/master.zip)
 1. Find out your language code ([here is a language codes table](http://www.lingoes.net/en/translator/langcode.htm))
 1. Copy `/src/chrome/locale/en-US/` to `/src/chrome/locale/<Your language code>`
-1. Translate `/src/chrome/locale/<Your language code>/policeman.properties`
+1. Edit and Translate `/src/chrome/locale/<Your language code>/policeman.properties` (it's a plain text file)
    * leave left-hand `key =` parts intact
    * note that special `%1$S` (`%2$S` etc.) parts will be replaced depending on context (it may be a number, domain name or something like that), so when original string contains N of these, your translation must have N of them as well
    * take comments into account (comments start with `#`)
