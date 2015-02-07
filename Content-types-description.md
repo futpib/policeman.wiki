@@ -3,7 +3,7 @@ Matches any request
 ### Images
 Pictures and Graphics 
 ### Media
-Audio and Videos (only html5 things, videos loaded by plug-ins like flash fall into [Object](#Objects) category)
+Audio and Videos (only html5 things, videos loaded by plug-ins like flash fall into [Object](#objects) category)
 ### Styles
 Cascading Style Sheets (CSS)
 ### Fonts
